@@ -1,0 +1,15 @@
+# Ignorar todo
+*
+
+# Directorios
+!*/
+
+# Código fuente
+!*.c
+!*.h
+
+# Compilación y documentación
+!Makefile
+!README.md
+!LICENSE
+!.gitignore
